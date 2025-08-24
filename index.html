@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#111827">
+  <title>Lyric Melody Game</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="theme-neutral">
+  <header id="appHeader">
+    <h1>Lyric Melody Game</h1>
+    <p>Read the trigger line, guess the melody. Built for Tyler & Bethany 💛</p>
+  </header>
+
+  <button id="resetBtn" class="reset fixed-reset hidden">Reset</button>
+
+  <main>
+    <!-- SETUP VIEW -->
+    <section id="setupView" class="view active">
+      <div class="panel">
+        <h2>Setup</h2>
+
+        <div class="control-group">
+          <label>Player Names</label>
+          <div class="names">
+            <label>Player 1 <input id="p1Name" type="text" placeholder="Player 1" value="Player 1"></label>
+            <label>Player 2 <input id="p2Name" type="text" placeholder="Player 2" value=""></label>
+            <label class="inline"><input type="checkbox" id="twoPlayer"> Two players</label>
+          </div>
+        </div>
+
+        <div class="control-group">
+          <label>Decades</label>
+          <div class="chips" id="decade-chips"></div>
+        </div>
+
+        <div class="control-row toggles">
+          <label class="inline"><input type="checkbox" id="uniqueMode" checked> No repeats</label>
+          <label class="inline"><input type="checkbox" id="showClue"> Show clue</label>
+        </div>
+
+        <div class="control-row toggles">
+          <label class="inline"><input type="checkbox" id="timedMode"> Timer</label>
+          <div id="timerChoices" class="radios disabled">
+            <label><input type="radio" name="timerLen" value="15"> 15s</label>
+            <label><input type="radio" name="timerLen" value="30" checked> 30s</label>
+            <label><input type="radio" name="timerLen" value="60"> 60s</label>
+          </div>
+        </div>
+
+        <div class="control-row lengths">
+          <label>Game length:</label>
+          <label><input type="radio" name="gameLen" value="10" checked> Short (10)</label>
+          <label><input type="radio" name="gameLen" value="50"> Medium (50)</label>
+          <label><input type="radio" name="gameLen" value="100"> Long (100)</label>
+        </div>
+
+        <div class="control-row start-row">
+          <button id="startBtn" class="primary">Start Game</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- GAME VIEW -->
+    <section id="gameView" class="view hidden">
+      <!-- Fixed-height stage area (scoreboard + gameplay card) -->
+      <div class="stage">
+        <section class="scoreboard">
+          <div class="sb-left">
+            <div id="p1Wrap" class="pscore"><span id="p1Label">Player 1:</span> <strong id="p1Score">0</strong></div>
+            <div id="p2Wrap" class="pscore hidden"><span id="p2Label">Player 2:</span> <strong id="p2Score">0</strong></div>
+          </div>
+          <div class="sb-right">
+            <div>Round: <strong id="round">0</strong>/<strong id="roundLimit">0</strong></div>
+            <div>Remaining: <strong id="remaining">0</strong></div>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="card-scroll">
+            <h2 id="trigger">Trigger line will appear here</h2>
+            <p id="clue" class="muted"></p>
+            <div id="timer" class="timer" hidden style="display:none">30</div>
+            <div class="reveal" id="revealBox" hidden>
+              <div class="reveal-inner">
+                <h3 id="title"></h3>
+                <p id="meta"></p>
+                <a id="ytLink" class="linkbtn" href="#" target="_blank" rel="noopener">▶ Play on YouTube</a>
+              </div>
+            </div>
+            <div id="gameOver" class="gameover hidden"></div>
+          </div>
+        </section>
+      </div>
+
+      <!-- Fixed actions area (never moves) -->
+      <section class="actions-fixed">
+        <button id="revealBtn" class="action reveal-big">Reveal</button>
+        <div class="triple-row">
+          <button id="correctBtn" class="action success triple">Correct</button>
+          <button id="skipBtn" class="action warn triple">Skip</button>
+          <button id="nextBtn" class="action triple">Next</button>
+        </div>
+      </section>
+    </section>
+
+    <!-- RESULTS VIEW -->
+    <section id="resultsView" class="view hidden">
+      <div class="panel">
+        <h2>Results</h2>
+        <div id="finalSummary"></div>
+        <ol id="historyList" class="history"></ol>
+        <div class="control-row">
+          <button id="playAgainBtn" class="primary">Play Again</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <small id="footerTip">Tip: Add to Home Screen to install. Works offline.</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

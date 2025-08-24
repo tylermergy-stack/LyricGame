@@ -1,0 +1,1978 @@
+[
+  {
+    "song": "Hey Jude",
+    "artist": "The Beatles",
+    "year": 1968,
+    "trigger": "Take a sad song and make it better",
+    "clue": "Beatles singalong classic",
+    "decade": "1960s"
+  },
+  {
+    "song": "Yesterday",
+    "artist": "The Beatles",
+    "year": 1965,
+    "trigger": "All my troubles seemed so far away",
+    "clue": "Melancholy Beatles ballad",
+    "decade": "1960s"
+  },
+  {
+    "song": "I Can't Get No Satisfaction",
+    "artist": "The Rolling Stones",
+    "year": 1965,
+    "trigger": "I can't get no satisfaction",
+    "clue": "British rock anthem",
+    "decade": "1960s"
+  },
+  {
+    "song": "Respect",
+    "artist": "Aretha Franklin",
+    "year": 1967,
+    "trigger": "R-E-S-P-E-C-T",
+    "clue": "Queen of Soul empowerment",
+    "decade": "1960s"
+  },
+  {
+    "song": "My Girl",
+    "artist": "The Temptations",
+    "year": 1965,
+    "trigger": "I've got sunshine on a cloudy day",
+    "clue": "Motown classic",
+    "decade": "1960s"
+  },
+  {
+    "song": "Good Vibrations",
+    "artist": "The Beach Boys",
+    "year": 1966,
+    "trigger": "I'm pickin' up good vibrations",
+    "clue": "Surf rock anthem",
+    "decade": "1960s"
+  },
+  {
+    "song": "Like a Rolling Stone",
+    "artist": "Bob Dylan",
+    "year": 1965,
+    "trigger": "How does it feel?",
+    "clue": "Folk-rock classic",
+    "decade": "1960s"
+  },
+  {
+    "song": "Stand by Me",
+    "artist": "Ben E. King",
+    "year": 1961,
+    "trigger": "Darlin', darlin', stand by me",
+    "clue": "Soulful timeless ballad",
+    "decade": "1960s"
+  },
+  {
+    "song": "What a Wonderful World",
+    "artist": "Louis Armstrong",
+    "year": 1967,
+    "trigger": "I see trees of green, red roses too",
+    "clue": "Jazz standard",
+    "decade": "1960s"
+  },
+  {
+    "song": "A Hard Day's Night",
+    "artist": "The Beatles",
+    "year": 1964,
+    "trigger": "It's been a hard day's night",
+    "clue": "Beatlesmania classic",
+    "decade": "1960s"
+  },
+  {
+    "song": "The Sound of Silence",
+    "artist": "Simon & Garfunkel",
+    "year": 1965,
+    "trigger": "Hello darkness, my old friend",
+    "clue": "Haunting folk duo",
+    "decade": "1960s"
+  },
+  {
+    "song": "Ring of Fire",
+    "artist": "Johnny Cash",
+    "year": 1963,
+    "trigger": "I fell into a burning ring of fire",
+    "clue": "Country crossover",
+    "decade": "1960s"
+  },
+  {
+    "song": "I Heard It Through the Grapevine",
+    "artist": "Marvin Gaye",
+    "year": 1968,
+    "trigger": "I bet you're wonderin' how I knew",
+    "clue": "Motown hit",
+    "decade": "1960s"
+  },
+  {
+    "song": "House of the Rising Sun",
+    "artist": "The Animals",
+    "year": 1964,
+    "trigger": "There is a house in New Orleans",
+    "clue": "Blues-rock classic",
+    "decade": "1960s"
+  },
+  {
+    "song": "Unchained Melody",
+    "artist": "The Righteous Brothers",
+    "year": 1965,
+    "trigger": "Oh, my love, my darling",
+    "clue": "Romantic ballad",
+    "decade": "1960s"
+  },
+  {
+    "song": "Gimme Shelter",
+    "artist": "The Rolling Stones",
+    "year": 1969,
+    "trigger": "War, children, it's just a shot away",
+    "clue": "Rock protest song",
+    "decade": "1960s"
+  },
+  {
+    "song": "Suspicious Minds",
+    "artist": "Elvis Presley",
+    "year": 1969,
+    "trigger": "We're caught in a trap",
+    "clue": "King of Rock late hit",
+    "decade": "1960s"
+  },
+  {
+    "song": "California Dreamin’",
+    "artist": "The Mamas & the Papas",
+    "year": 1965,
+    "trigger": "All the leaves are brown",
+    "clue": "Hippie-era anthem",
+    "decade": "1960s"
+  },
+  {
+    "song": "Papa’s Got a Brand New Bag",
+    "artist": "James Brown",
+    "year": 1965,
+    "trigger": "Come here sister, Papa’s in the swing",
+    "clue": "Godfather of Soul",
+    "decade": "1960s"
+  },
+  {
+    "song": "Light My Fire",
+    "artist": "The Doors",
+    "year": 1967,
+    "trigger": "Come on baby, light my fire",
+    "clue": "Psychedelic rock",
+    "decade": "1960s"
+  },
+  {
+    "song": "Bohemian Rhapsody",
+    "artist": "Queen",
+    "year": 1975,
+    "trigger": "Is this the real life? Is this just fantasy?",
+    "clue": "Rock opera masterpiece",
+    "decade": "1970s"
+  },
+  {
+    "song": "Dancing Queen",
+    "artist": "ABBA",
+    "year": 1976,
+    "trigger": "You can dance, you can jive",
+    "clue": "Disco anthem",
+    "decade": "1970s"
+  },
+  {
+    "song": "Stayin' Alive",
+    "artist": "Bee Gees",
+    "year": 1977,
+    "trigger": "Ah, ah, ah, ah, stayin' alive",
+    "clue": "Disco fever hit",
+    "decade": "1970s"
+  },
+  {
+    "song": "Hotel California",
+    "artist": "Eagles",
+    "year": 1977,
+    "trigger": "Welcome to the Hotel California",
+    "clue": "Classic rock epic",
+    "decade": "1970s"
+  },
+  {
+    "song": "Let It Be",
+    "artist": "The Beatles",
+    "year": 1970,
+    "trigger": "When I find myself in times of trouble",
+    "clue": "Spiritual Beatles ballad",
+    "decade": "1970s"
+  },
+  {
+    "song": "Sweet Home Alabama",
+    "artist": "Lynyrd Skynyrd",
+    "year": 1974,
+    "trigger": "Sweet home Alabama",
+    "clue": "Southern rock anthem",
+    "decade": "1970s"
+  },
+  {
+    "song": "Superstition",
+    "artist": "Stevie Wonder",
+    "year": 1972,
+    "trigger": "When you believe in things",
+    "clue": "Funky Motown groove",
+    "decade": "1970s"
+  },
+  {
+    "song": "Stairway to Heaven",
+    "artist": "Led Zeppelin",
+    "year": 1971,
+    "trigger": "There's a lady who's sure",
+    "clue": "Legendary rock ballad",
+    "decade": "1970s"
+  },
+  {
+    "song": "American Pie",
+    "artist": "Don McLean",
+    "year": 1971,
+    "trigger": "Bye bye Miss American Pie",
+    "clue": "Storytelling classic",
+    "decade": "1970s"
+  },
+  {
+    "song": "Bridge Over Troubled Water",
+    "artist": "Simon & Garfunkel",
+    "year": 1970,
+    "trigger": "Like a bridge over troubled water",
+    "clue": "Folk-rock ballad",
+    "decade": "1970s"
+  },
+  {
+    "song": "Lean on Me",
+    "artist": "Bill Withers",
+    "year": 1972,
+    "trigger": "Lean on me, when you're not strong",
+    "clue": "Soul anthem",
+    "decade": "1970s"
+  },
+  {
+    "song": "Imagine",
+    "artist": "John Lennon",
+    "year": 1971,
+    "trigger": "Imagine all the people",
+    "clue": "Peace anthem",
+    "decade": "1970s"
+  },
+  {
+    "song": "I Will Survive",
+    "artist": "Gloria Gaynor",
+    "year": 1978,
+    "trigger": "Oh no, not I, I will survive",
+    "clue": "Disco empowerment",
+    "decade": "1970s"
+  },
+  {
+    "song": "Dream On",
+    "artist": "Aerosmith",
+    "year": 1973,
+    "trigger": "Sing with me, sing for the years",
+    "clue": "Hard rock anthem",
+    "decade": "1970s"
+  },
+  {
+    "song": "We Are the Champions",
+    "artist": "Queen",
+    "year": 1977,
+    "trigger": "We are the champions, my friend",
+    "clue": "Sports anthem",
+    "decade": "1970s"
+  },
+  {
+    "song": "September",
+    "artist": "Earth, Wind & Fire",
+    "year": 1978,
+    "trigger": "Do you remember the 21st night of September?",
+    "clue": "Funky disco",
+    "decade": "1970s"
+  },
+  {
+    "song": "Go Your Own Way",
+    "artist": "Fleetwood Mac",
+    "year": 1977,
+    "trigger": "You can go your own way",
+    "clue": "Rumours-era classic",
+    "decade": "1970s"
+  },
+  {
+    "song": "Knockin’ on Heaven’s Door",
+    "artist": "Bob Dylan",
+    "year": 1973,
+    "trigger": "Mama, take this badge off of me",
+    "clue": "Folk-rock standard",
+    "decade": "1970s"
+  },
+  {
+    "song": "Piano Man",
+    "artist": "Billy Joel",
+    "year": 1973,
+    "trigger": "Sing us a song, you're the piano man",
+    "clue": "Bar ballad singalong",
+    "decade": "1970s"
+  },
+  {
+    "song": "Tiny Dancer",
+    "artist": "Elton John",
+    "year": 1971,
+    "trigger": "Hold me closer tiny dancer",
+    "clue": "Elton classic",
+    "decade": "1970s"
+  },
+  {
+    "song": "Heart of Glass",
+    "artist": "Blondie",
+    "year": 1979,
+    "trigger": "Once I had a love and it was a gas",
+    "clue": "New wave disco",
+    "decade": "1970s"
+  },
+  {
+    "song": "Anarchy in the U.K.",
+    "artist": "Sex Pistols",
+    "year": 1976,
+    "trigger": "I am an antichrist",
+    "clue": "Punk rock birth",
+    "decade": "1970s"
+  },
+  {
+    "song": "Roxanne",
+    "artist": "The Police",
+    "year": 1978,
+    "trigger": "Roxanne, you don't have to put on the red light",
+    "clue": "Reggae rock blend",
+    "decade": "1970s"
+  },
+  {
+    "song": "Stay With Me",
+    "artist": "Faces",
+    "year": 1971,
+    "trigger": "Stay with me, stay with me",
+    "clue": "Rod Stewart rocker",
+    "decade": "1970s"
+  },
+  {
+    "song": "Black Dog",
+    "artist": "Led Zeppelin",
+    "year": 1971,
+    "trigger": "Hey hey mama",
+    "clue": "Hard rock riff legend",
+    "decade": "1970s"
+  },
+  {
+    "song": "Born to Run",
+    "artist": "Bruce Springsteen",
+    "year": 1975,
+    "trigger": "Tramps like us, baby we were born to run",
+    "clue": "Rock anthem",
+    "decade": "1970s"
+  },
+  {
+    "song": "More Than a Feeling",
+    "artist": "Boston",
+    "year": 1976,
+    "trigger": "It's more than a feeling",
+    "clue": "Arena rock hit",
+    "decade": "1970s"
+  },
+  {
+    "song": "Let’s Stay Together",
+    "artist": "Al Green",
+    "year": 1972,
+    "trigger": "I'm so in love with you",
+    "clue": "Soul ballad",
+    "decade": "1970s"
+  },
+  {
+    "song": "London Calling",
+    "artist": "The Clash",
+    "year": 1979,
+    "trigger": "London calling to the faraway towns",
+    "clue": "Punk anthem",
+    "decade": "1970s"
+  },
+  {
+    "song": "Rich Girl",
+    "artist": "Hall & Oates",
+    "year": 1977,
+    "trigger": "You're a rich girl",
+    "clue": "Blue-eyed soul pop",
+    "decade": "1970s"
+  },
+  {
+    "song": "Billie Jean",
+    "artist": "Michael Jackson",
+    "year": 1982,
+    "trigger": "She says the kid is not my son",
+    "clue": "King of Pop dance floor hit",
+    "decade": "1980s"
+  },
+  {
+    "song": "Thriller",
+    "artist": "Michael Jackson",
+    "year": 1982,
+    "trigger": "’Cause this is thriller",
+    "clue": "Most famous music video ever",
+    "decade": "1980s"
+  },
+  {
+    "song": "Like a Virgin",
+    "artist": "Madonna",
+    "year": 1984,
+    "trigger": "Like a virgin",
+    "clue": "Queen of Pop breakthrough",
+    "decade": "1980s"
+  },
+  {
+    "song": "Material Girl",
+    "artist": "Madonna",
+    "year": 1984,
+    "trigger": "We are living in a material world",
+    "clue": "80s fashion anthem",
+    "decade": "1980s"
+  },
+  {
+    "song": "Girls Just Want to Have Fun",
+    "artist": "Cyndi Lauper",
+    "year": 1983,
+    "trigger": "Oh girls, they wanna have fun",
+    "clue": "80s party anthem",
+    "decade": "1980s"
+  },
+  {
+    "song": "Time After Time",
+    "artist": "Cyndi Lauper",
+    "year": 1983,
+    "trigger": "If you’re lost you can look",
+    "clue": "Tender pop ballad",
+    "decade": "1980s"
+  },
+  {
+    "song": "Don’t Stop Believin’",
+    "artist": "Journey",
+    "year": 1981,
+    "trigger": "Just a small-town girl",
+    "clue": "Karaoke classic",
+    "decade": "1980s"
+  },
+  {
+    "song": "Any Way You Want It",
+    "artist": "Journey",
+    "year": 1980,
+    "trigger": "Any way you want it",
+    "clue": "Arena rock staple",
+    "decade": "1980s"
+  },
+  {
+    "song": "Sweet Child O’ Mine",
+    "artist": "Guns N’ Roses",
+    "year": 1987,
+    "trigger": "Sweet child o’ mine",
+    "clue": "Rock anthem",
+    "decade": "1980s"
+  },
+  {
+    "song": "Paradise City",
+    "artist": "Guns N’ Roses",
+    "year": 1987,
+    "trigger": "Take me down to the paradise city",
+    "clue": "Hard rock singalong",
+    "decade": "1980s"
+  },
+  {
+    "song": "Livin’ on a Prayer",
+    "artist": "Bon Jovi",
+    "year": 1986,
+    "trigger": "Whoa, we’re halfway there",
+    "clue": "Arena anthem",
+    "decade": "1980s"
+  },
+  {
+    "song": "You Give Love a Bad Name",
+    "artist": "Bon Jovi",
+    "year": 1986,
+    "trigger": "Shot through the heart",
+    "clue": "80s hair rock",
+    "decade": "1980s"
+  },
+  {
+    "song": "With or Without You",
+    "artist": "U2",
+    "year": 1987,
+    "trigger": "With or without you",
+    "clue": "Emotional stadium anthem",
+    "decade": "1980s"
+  },
+  {
+    "song": "Sunday Bloody Sunday",
+    "artist": "U2",
+    "year": 1983,
+    "trigger": "How long, how long must we sing this song?",
+    "clue": "Protest anthem",
+    "decade": "1980s"
+  },
+  {
+    "song": "Every Breath You Take",
+    "artist": "The Police",
+    "year": 1983,
+    "trigger": "Every breath you take",
+    "clue": "Often mistaken as a love song",
+    "decade": "1980s"
+  },
+  {
+    "song": "Africa",
+    "artist": "Toto",
+    "year": 1982,
+    "trigger": "I bless the rains down in Africa",
+    "clue": "Smooth 80s soft rock",
+    "decade": "1980s"
+  },
+  {
+    "song": "Rosanna",
+    "artist": "Toto",
+    "year": 1982,
+    "trigger": "Meet you all the way",
+    "clue": "Grammy-winning track",
+    "decade": "1980s"
+  },
+  {
+    "song": "Take on Me",
+    "artist": "a-ha",
+    "year": 1985,
+    "trigger": "Take on me",
+    "clue": "Famous pencil-drawn video",
+    "decade": "1980s"
+  },
+  {
+    "song": "The Final Countdown",
+    "artist": "Europe",
+    "year": 1986,
+    "trigger": "It’s the final countdown",
+    "clue": "Stadium anthem",
+    "decade": "1980s"
+  },
+  {
+    "song": "Eye of the Tiger",
+    "artist": "Survivor",
+    "year": 1982,
+    "trigger": "It’s the eye of the tiger",
+    "clue": "Rocky III theme",
+    "decade": "1980s"
+  },
+  {
+    "song": "In the Air Tonight",
+    "artist": "Phil Collins",
+    "year": 1981,
+    "trigger": "I can feel it coming in the air tonight",
+    "clue": "Iconic drum fill",
+    "decade": "1980s"
+  },
+  {
+    "song": "Against All Odds",
+    "artist": "Phil Collins",
+    "year": 1984,
+    "trigger": "Take a look at me now",
+    "clue": "Emotional ballad",
+    "decade": "1980s"
+  },
+  {
+    "song": "Wake Me Up Before You Go-Go",
+    "artist": "Wham!",
+    "year": 1984,
+    "trigger": "Wake me up before you go-go",
+    "clue": "Colorful pop",
+    "decade": "1980s"
+  },
+  {
+    "song": "Careless Whisper",
+    "artist": "George Michael",
+    "year": 1984,
+    "trigger": "Guilty feet have got no rhythm",
+    "clue": "Saxophone classic",
+    "decade": "1980s"
+  },
+  {
+    "song": "Faith",
+    "artist": "George Michael",
+    "year": 1987,
+    "trigger": "I gotta have faith",
+    "clue": "Solo breakthrough",
+    "decade": "1980s"
+  },
+  {
+    "song": "I Wanna Dance With Somebody",
+    "artist": "Whitney Houston",
+    "year": 1987,
+    "trigger": "Oh, I wanna dance with somebody",
+    "clue": "Diva anthem",
+    "decade": "1980s"
+  },
+  {
+    "song": "Greatest Love of All",
+    "artist": "Whitney Houston",
+    "year": 1986,
+    "trigger": "Learning to love yourself",
+    "clue": "Vocal powerhouse",
+    "decade": "1980s"
+  },
+  {
+    "song": "Beat It",
+    "artist": "Michael Jackson",
+    "year": 1982,
+    "trigger": "Just beat it",
+    "clue": "Eddie Van Halen guitar",
+    "decade": "1980s"
+  },
+  {
+    "song": "Pour Some Sugar on Me",
+    "artist": "Def Leppard",
+    "year": 1987,
+    "trigger": "Pour some sugar on me",
+    "clue": "Hair metal hit",
+    "decade": "1980s"
+  },
+  {
+    "song": "Photograph",
+    "artist": "Def Leppard",
+    "year": 1983,
+    "trigger": "I don’t want your photograph",
+    "clue": "Arena rock",
+    "decade": "1980s"
+  },
+  {
+    "song": "Don’t You (Forget About Me)",
+    "artist": "Simple Minds",
+    "year": 1985,
+    "trigger": "Don’t you forget about me",
+    "clue": "Breakfast Club",
+    "decade": "1980s"
+  },
+  {
+    "song": "Hungry Like the Wolf",
+    "artist": "Duran Duran",
+    "year": 1982,
+    "trigger": "Hungry like the wolf",
+    "clue": "New wave",
+    "decade": "1980s"
+  },
+  {
+    "song": "Rio",
+    "artist": "Duran Duran",
+    "year": 1982,
+    "trigger": "Her name is Rio",
+    "clue": "MTV favorite",
+    "decade": "1980s"
+  },
+  {
+    "song": "Tainted Love",
+    "artist": "Soft Cell",
+    "year": 1981,
+    "trigger": "Once I ran to you",
+    "clue": "Synthpop classic",
+    "decade": "1980s"
+  },
+  {
+    "song": "West End Girls",
+    "artist": "Pet Shop Boys",
+    "year": 1984,
+    "trigger": "West end girls",
+    "clue": "Electro pop",
+    "decade": "1980s"
+  },
+  {
+    "song": "Sweet Dreams (Are Made of This)",
+    "artist": "Eurythmics",
+    "year": 1983,
+    "trigger": "Sweet dreams are made of this",
+    "clue": "Synth hit",
+    "decade": "1980s"
+  },
+  {
+    "song": "Don’t You Want Me",
+    "artist": "The Human League",
+    "year": 1981,
+    "trigger": "Don’t you want me baby",
+    "clue": "New wave",
+    "decade": "1980s"
+  },
+  {
+    "song": "Bette Davis Eyes",
+    "artist": "Kim Carnes",
+    "year": 1981,
+    "trigger": "She’s got Bette Davis eyes",
+    "clue": "80s #1",
+    "decade": "1980s"
+  },
+  {
+    "song": "Love Shack",
+    "artist": "The B-52’s",
+    "year": 1989,
+    "trigger": "The love shack is a little old place",
+    "clue": "Quirky party anthem",
+    "decade": "1980s"
+  },
+  {
+    "song": "Smells Like Teen Spirit",
+    "artist": "Nirvana",
+    "year": 1991,
+    "trigger": "Here we are now, entertain us",
+    "clue": "Grunge explosion",
+    "decade": "1990s"
+  },
+  {
+    "song": "Come As You Are",
+    "artist": "Nirvana",
+    "year": 1991,
+    "trigger": "Come as you are",
+    "clue": "Grunge classic",
+    "decade": "1990s"
+  },
+  {
+    "song": "Wonderwall",
+    "artist": "Oasis",
+    "year": 1995,
+    "trigger": "Today is gonna be the day",
+    "clue": "Britpop anthem",
+    "decade": "1990s"
+  },
+  {
+    "song": "Don’t Look Back in Anger",
+    "artist": "Oasis",
+    "year": 1995,
+    "trigger": "So Sally can wait",
+    "clue": "Britpop singalong",
+    "decade": "1990s"
+  },
+  {
+    "song": "I Want It That Way",
+    "artist": "Backstreet Boys",
+    "year": 1999,
+    "trigger": "Tell me why",
+    "clue": "Boy band peak hit",
+    "decade": "1990s"
+  },
+  {
+    "song": "Everybody (Backstreet’s Back)",
+    "artist": "Backstreet Boys",
+    "year": 1997,
+    "trigger": "Everybody, yeah",
+    "clue": "Boy band party anthem",
+    "decade": "1990s"
+  },
+  {
+    "song": "…Baby One More Time",
+    "artist": "Britney Spears",
+    "year": 1998,
+    "trigger": "Hit me baby one more time",
+    "clue": "Teen pop breakout",
+    "decade": "1990s"
+  },
+  {
+    "song": "Sometimes",
+    "artist": "Britney Spears",
+    "year": 1999,
+    "trigger": "Sometimes I run",
+    "clue": "Pop ballad",
+    "decade": "1990s"
+  },
+  {
+    "song": "Genie in a Bottle",
+    "artist": "Christina Aguilera",
+    "year": 1999,
+    "trigger": "If you wanna be with me",
+    "clue": "Pop diva debut",
+    "decade": "1990s"
+  },
+  {
+    "song": "My Heart Will Go On",
+    "artist": "Celine Dion",
+    "year": 1997,
+    "trigger": "Near, far, wherever you are",
+    "clue": "Titanic theme",
+    "decade": "1990s"
+  },
+  {
+    "song": "Because You Loved Me",
+    "artist": "Celine Dion",
+    "year": 1996,
+    "trigger": "You were my strength when I was weak",
+    "clue": "Romantic ballad",
+    "decade": "1990s"
+  },
+  {
+    "song": "Always Be My Baby",
+    "artist": "Mariah Carey",
+    "year": 1996,
+    "trigger": "You'll always be a part of me",
+    "clue": "R&B ballad",
+    "decade": "1990s"
+  },
+  {
+    "song": "Fantasy",
+    "artist": "Mariah Carey",
+    "year": 1995,
+    "trigger": "Sweet sweet fantasy baby",
+    "clue": "Pop-R&B hybrid",
+    "decade": "1990s"
+  },
+  {
+    "song": "No Scrubs",
+    "artist": "TLC",
+    "year": 1999,
+    "trigger": "I don’t want no scrub",
+    "clue": "90s girl power",
+    "decade": "1990s"
+  },
+  {
+    "song": "Waterfalls",
+    "artist": "TLC",
+    "year": 1995,
+    "trigger": "Don’t go chasing waterfalls",
+    "clue": "Social message anthem",
+    "decade": "1990s"
+  },
+  {
+    "song": "Killing Me Softly",
+    "artist": "Fugees",
+    "year": 1996,
+    "trigger": "Strumming my pain with his fingers",
+    "clue": "Hip-hop soul cover",
+    "decade": "1990s"
+  },
+  {
+    "song": "Ready or Not",
+    "artist": "Fugees",
+    "year": 1996,
+    "trigger": "Ready or not, here I come",
+    "clue": "Hip-hop classic",
+    "decade": "1990s"
+  },
+  {
+    "song": "Gangsta’s Paradise",
+    "artist": "Coolio",
+    "year": 1995,
+    "trigger": "Been spending most our lives",
+    "clue": "Rap anthem",
+    "decade": "1990s"
+  },
+  {
+    "song": "California Love",
+    "artist": "2Pac ft. Dr. Dre",
+    "year": 1995,
+    "trigger": "California love",
+    "clue": "West Coast rap",
+    "decade": "1990s"
+  },
+  {
+    "song": "Mo Money Mo Problems",
+    "artist": "Notorious B.I.G.",
+    "year": 1997,
+    "trigger": "I don’t know what they want from me",
+    "clue": "Hip-hop hit",
+    "decade": "1990s"
+  },
+  {
+    "song": "Juicy",
+    "artist": "Notorious B.I.G.",
+    "year": 1994,
+    "trigger": "It was all a dream",
+    "clue": "Rap classic",
+    "decade": "1990s"
+  },
+  {
+    "song": "Creep",
+    "artist": "Radiohead",
+    "year": 1992,
+    "trigger": "I’m a creep, I’m a weirdo",
+    "clue": "Alt-rock ballad",
+    "decade": "1990s"
+  },
+  {
+    "song": "High and Dry",
+    "artist": "Radiohead",
+    "year": 1995,
+    "trigger": "Don’t leave me high",
+    "clue": "Melancholic rock",
+    "decade": "1990s"
+  },
+  {
+    "song": "Torn",
+    "artist": "Natalie Imbruglia",
+    "year": 1997,
+    "trigger": "I’m all out of faith",
+    "clue": "Pop ballad",
+    "decade": "1990s"
+  },
+  {
+    "song": "Iris",
+    "artist": "Goo Goo Dolls",
+    "year": 1998,
+    "trigger": "I don’t want the world to see me",
+    "clue": "Movie soundtrack hit",
+    "decade": "1990s"
+  },
+  {
+    "song": "Black Hole Sun",
+    "artist": "Soundgarden",
+    "year": 1994,
+    "trigger": "Black hole sun, won’t you come",
+    "clue": "Grunge hit",
+    "decade": "1990s"
+  },
+  {
+    "song": "Jeremy",
+    "artist": "Pearl Jam",
+    "year": 1991,
+    "trigger": "Jeremy spoke in class today",
+    "clue": "Alt-rock story song",
+    "decade": "1990s"
+  },
+  {
+    "song": "Alive",
+    "artist": "Pearl Jam",
+    "year": 1991,
+    "trigger": "I’m still alive",
+    "clue": "Rock anthem",
+    "decade": "1990s"
+  },
+  {
+    "song": "Losing My Religion",
+    "artist": "R.E.M.",
+    "year": 1991,
+    "trigger": "That’s me in the corner",
+    "clue": "Alt-rock classic",
+    "decade": "1990s"
+  },
+  {
+    "song": "Man on the Moon",
+    "artist": "R.E.M.",
+    "year": 1992,
+    "trigger": "If you believed they put a man on the moon",
+    "clue": "Tribute song",
+    "decade": "1990s"
+  },
+  {
+    "song": "Basket Case",
+    "artist": "Green Day",
+    "year": 1994,
+    "trigger": "Do you have the time",
+    "clue": "Pop-punk breakthrough",
+    "decade": "1990s"
+  },
+  {
+    "song": "Good Riddance (Time of Your Life)",
+    "artist": "Green Day",
+    "year": 1997,
+    "trigger": "It’s something unpredictable",
+    "clue": "Graduation anthem",
+    "decade": "1990s"
+  },
+  {
+    "song": "Semi-Charmed Life",
+    "artist": "Third Eye Blind",
+    "year": 1997,
+    "trigger": "I want something else",
+    "clue": "90s alt-rock pop",
+    "decade": "1990s"
+  },
+  {
+    "song": "Bittersweet Symphony",
+    "artist": "The Verve",
+    "year": 1997,
+    "trigger": "Cause it’s a bittersweet symphony",
+    "clue": "Britpop epic",
+    "decade": "1990s"
+  },
+  {
+    "song": "Wannabe",
+    "artist": "Spice Girls",
+    "year": 1996,
+    "trigger": "If you wanna be my lover",
+    "clue": "Girl power anthem",
+    "decade": "1990s"
+  },
+  {
+    "song": "2 Become 1",
+    "artist": "Spice Girls",
+    "year": 1996,
+    "trigger": "Wanna make love to ya baby",
+    "clue": "Pop ballad",
+    "decade": "1990s"
+  },
+  {
+    "song": "MMMBop",
+    "artist": "Hanson",
+    "year": 1997,
+    "trigger": "MMMBop, ba duba dop",
+    "clue": "Teen pop hit",
+    "decade": "1990s"
+  },
+  {
+    "song": "Barbie Girl",
+    "artist": "Aqua",
+    "year": 1997,
+    "trigger": "I’m a Barbie girl",
+    "clue": "Campy Euro-pop",
+    "decade": "1990s"
+  },
+  {
+    "song": "Tubthumping",
+    "artist": "Chumbawamba",
+    "year": 1997,
+    "trigger": "I get knocked down",
+    "clue": "Singalong pub anthem",
+    "decade": "1990s"
+  },
+  {
+    "song": "Hey Ya!",
+    "artist": "Outkast",
+    "year": 2003,
+    "trigger": "Shake it like a Polaroid picture",
+    "clue": "Funky hip-hop crossover",
+    "decade": "2000s"
+  },
+  {
+    "song": "Ms. Jackson",
+    "artist": "Outkast",
+    "year": 2000,
+    "trigger": "I’m sorry Ms. Jackson",
+    "clue": "Southern hip-hop classic",
+    "decade": "2000s"
+  },
+  {
+    "song": "Crazy in Love",
+    "artist": "Beyoncé ft. Jay-Z",
+    "year": 2003,
+    "trigger": "Got me looking so crazy right now",
+    "clue": "Solo debut smash",
+    "decade": "2000s"
+  },
+  {
+    "song": "Single Ladies (Put a Ring on It)",
+    "artist": "Beyoncé",
+    "year": 2008,
+    "trigger": "If you liked it then you shoulda put a ring on it",
+    "clue": "Empowerment anthem",
+    "decade": "2000s"
+  },
+  {
+    "song": "Umbrella",
+    "artist": "Rihanna",
+    "year": 2007,
+    "trigger": "You can stand under my umbrella",
+    "clue": "R&B meets pop anthem",
+    "decade": "2000s"
+  },
+  {
+    "song": "Pon de Replay",
+    "artist": "Rihanna",
+    "year": 2005,
+    "trigger": "Come Mr. DJ song pon de replay",
+    "clue": "Debut single",
+    "decade": "2000s"
+  },
+  {
+    "song": "Lose Yourself",
+    "artist": "Eminem",
+    "year": 2002,
+    "trigger": "You only get one shot, do not miss your chance",
+    "clue": "Motivational rap anthem",
+    "decade": "2000s"
+  },
+  {
+    "song": "Without Me",
+    "artist": "Eminem",
+    "year": 2002,
+    "trigger": "Guess who’s back, back again",
+    "clue": "Playful rap hit",
+    "decade": "2000s"
+  },
+  {
+    "song": "In Da Club",
+    "artist": "50 Cent",
+    "year": 2003,
+    "trigger": "Go shorty, it’s your birthday",
+    "clue": "Club anthem",
+    "decade": "2000s"
+  },
+  {
+    "song": "Candy Shop",
+    "artist": "50 Cent",
+    "year": 2005,
+    "trigger": "I’ll take you to the candy shop",
+    "clue": "Racy hip-hop hit",
+    "decade": "2000s"
+  },
+  {
+    "song": "Hot in Herre",
+    "artist": "Nelly",
+    "year": 2002,
+    "trigger": "It’s getting hot in here",
+    "clue": "Club classic",
+    "decade": "2000s"
+  },
+  {
+    "song": "Dilemma",
+    "artist": "Nelly ft. Kelly Rowland",
+    "year": 2002,
+    "trigger": "No matter what I do",
+    "clue": "Hip-hop/R&B crossover",
+    "decade": "2000s"
+  },
+  {
+    "song": "Boulevard of Broken Dreams",
+    "artist": "Green Day",
+    "year": 2004,
+    "trigger": "I walk a lonely road",
+    "clue": "Pop-punk ballad",
+    "decade": "2000s"
+  },
+  {
+    "song": "American Idiot",
+    "artist": "Green Day",
+    "year": 2004,
+    "trigger": "Don’t wanna be an American idiot",
+    "clue": "Punk anthem",
+    "decade": "2000s"
+  },
+  {
+    "song": "Since U Been Gone",
+    "artist": "Kelly Clarkson",
+    "year": 2004,
+    "trigger": "Since you been gone",
+    "clue": "Pop-rock powerhouse",
+    "decade": "2000s"
+  },
+  {
+    "song": "Because of You",
+    "artist": "Kelly Clarkson",
+    "year": 2005,
+    "trigger": "Because of you I never stray",
+    "clue": "Emotional ballad",
+    "decade": "2000s"
+  },
+  {
+    "song": "Hips Don’t Lie",
+    "artist": "Shakira ft. Wyclef Jean",
+    "year": 2006,
+    "trigger": "Hips don’t lie",
+    "clue": "Latin crossover",
+    "decade": "2000s"
+  },
+  {
+    "song": "Whenever, Wherever",
+    "artist": "Shakira",
+    "year": 2001,
+    "trigger": "Lucky that my breasts are small and humble",
+    "clue": "Debut English hit",
+    "decade": "2000s"
+  },
+  {
+    "song": "Clocks",
+    "artist": "Coldplay",
+    "year": 2002,
+    "trigger": "Lights go out and I can’t be saved",
+    "clue": "Piano rock anthem",
+    "decade": "2000s"
+  },
+  {
+    "song": "Viva La Vida",
+    "artist": "Coldplay",
+    "year": 2008,
+    "trigger": "I used to rule the world",
+    "clue": "Orchestral pop-rock hit",
+    "decade": "2000s"
+  },
+  {
+    "song": "Yellow",
+    "artist": "Coldplay",
+    "year": 2000,
+    "trigger": "Look at the stars, look how they shine",
+    "clue": "Breakout ballad",
+    "decade": "2000s"
+  },
+  {
+    "song": "Mr. Brightside",
+    "artist": "The Killers",
+    "year": 2004,
+    "trigger": "Coming out of my cage",
+    "clue": "Alt-rock anthem",
+    "decade": "2000s"
+  },
+  {
+    "song": "Somebody Told Me",
+    "artist": "The Killers",
+    "year": 2004,
+    "trigger": "Somebody told me you had a boyfriend",
+    "clue": "Dance-rock hit",
+    "decade": "2000s"
+  },
+  {
+    "song": "Seven Nation Army",
+    "artist": "The White Stripes",
+    "year": 2003,
+    "trigger": "I’m gonna fight ‘em off",
+    "clue": "Rock riff classic",
+    "decade": "2000s"
+  },
+  {
+    "song": "Fell in Love With a Girl",
+    "artist": "The White Stripes",
+    "year": 2001,
+    "trigger": "Fell in love with a girl",
+    "clue": "Garage rock revival",
+    "decade": "2000s"
+  },
+  {
+    "song": "Gold Digger",
+    "artist": "Kanye West ft. Jamie Foxx",
+    "year": 2005,
+    "trigger": "She take my money",
+    "clue": "Hip-hop hit",
+    "decade": "2000s"
+  },
+  {
+    "song": "Stronger",
+    "artist": "Kanye West",
+    "year": 2007,
+    "trigger": "That that don’t kill me",
+    "clue": "Daft Punk sample hit",
+    "decade": "2000s"
+  },
+  {
+    "song": "Drop It Like It’s Hot",
+    "artist": "Snoop Dogg ft. Pharrell",
+    "year": 2004,
+    "trigger": "Drop it like it’s hot",
+    "clue": "Laid-back rap hit",
+    "decade": "2000s"
+  },
+  {
+    "song": "Beautiful",
+    "artist": "Snoop Dogg ft. Pharrell",
+    "year": 2003,
+    "trigger": "Beautiful, I just want you to know",
+    "clue": "Smooth hip-hop",
+    "decade": "2000s"
+  },
+  {
+    "song": "Cry Me a River",
+    "artist": "Justin Timberlake",
+    "year": 2002,
+    "trigger": "You were my sun",
+    "clue": "Breakup anthem",
+    "decade": "2000s"
+  },
+  {
+    "song": "SexyBack",
+    "artist": "Justin Timberlake",
+    "year": 2006,
+    "trigger": "I’m bringing sexy back",
+    "clue": "Club anthem",
+    "decade": "2000s"
+  },
+  {
+    "song": "Bye Bye Bye",
+    "artist": "NSYNC",
+    "year": 2000,
+    "trigger": "Ain’t no lie, baby, bye bye bye",
+    "clue": "Boy band farewell",
+    "decade": "2000s"
+  },
+  {
+    "song": "It’s Gonna Be Me",
+    "artist": "NSYNC",
+    "year": 2000,
+    "trigger": "It’s gonna be me",
+    "clue": "Pop meme classic",
+    "decade": "2000s"
+  },
+  {
+    "song": "Complicated",
+    "artist": "Avril Lavigne",
+    "year": 2002,
+    "trigger": "Why’d you have to go and make things so complicated",
+    "clue": "Pop-punk debut",
+    "decade": "2000s"
+  },
+  {
+    "song": "Sk8er Boi",
+    "artist": "Avril Lavigne",
+    "year": 2002,
+    "trigger": "He was a boy, she was a girl",
+    "clue": "Pop-punk story",
+    "decade": "2000s"
+  },
+  {
+    "song": "Bring Me to Life",
+    "artist": "Evanescence",
+    "year": 2003,
+    "trigger": "Wake me up inside",
+    "clue": "Goth-rock crossover",
+    "decade": "2000s"
+  },
+  {
+    "song": "My Immortal",
+    "artist": "Evanescence",
+    "year": 2003,
+    "trigger": "I’m so tired of being here",
+    "clue": "Haunting ballad",
+    "decade": "2000s"
+  },
+  {
+    "song": "Poker Face",
+    "artist": "Lady Gaga",
+    "year": 2008,
+    "trigger": "Can’t read my poker face",
+    "clue": "Pop-dance debut",
+    "decade": "2000s"
+  },
+  {
+    "song": "Just Dance",
+    "artist": "Lady Gaga",
+    "year": 2008,
+    "trigger": "Just dance, gonna be okay",
+    "clue": "Club breakout",
+    "decade": "2000s"
+  },
+  {
+    "song": "Rolling in the Deep",
+    "artist": "Adele",
+    "year": 2010,
+    "trigger": "We could have had it all",
+    "clue": "Soulful modern classic",
+    "decade": "2010s"
+  },
+  {
+    "song": "Someone Like You",
+    "artist": "Adele",
+    "year": 2011,
+    "trigger": "Never mind, I’ll find someone like you",
+    "clue": "Emotional ballad",
+    "decade": "2010s"
+  },
+  {
+    "song": "Set Fire to the Rain",
+    "artist": "Adele",
+    "year": 2011,
+    "trigger": "I set fire to the rain",
+    "clue": "Vocal powerhouse",
+    "decade": "2010s"
+  },
+  {
+    "song": "We Found Love",
+    "artist": "Rihanna ft. Calvin Harris",
+    "year": 2011,
+    "trigger": "We found love in a hopeless place",
+    "clue": "EDM-pop anthem",
+    "decade": "2010s"
+  },
+  {
+    "song": "Diamonds",
+    "artist": "Rihanna",
+    "year": 2012,
+    "trigger": "Shine bright like a diamond",
+    "clue": "Pop ballad",
+    "decade": "2010s"
+  },
+  {
+    "song": "Only Girl (In the World)",
+    "artist": "Rihanna",
+    "year": 2010,
+    "trigger": "Want you to make me feel like I’m the only girl",
+    "clue": "Dance anthem",
+    "decade": "2010s"
+  },
+  {
+    "song": "Firework",
+    "artist": "Katy Perry",
+    "year": 2010,
+    "trigger": "Baby, you’re a firework",
+    "clue": "Empowerment anthem",
+    "decade": "2010s"
+  },
+  {
+    "song": "Teenage Dream",
+    "artist": "Katy Perry",
+    "year": 2010,
+    "trigger": "You make me feel like I’m living a teenage dream",
+    "clue": "Pop anthem",
+    "decade": "2010s"
+  },
+  {
+    "song": "Call Me Maybe",
+    "artist": "Carly Rae Jepsen",
+    "year": 2011,
+    "trigger": "Hey, I just met you, and this is crazy",
+    "clue": "Viral pop hit",
+    "decade": "2010s"
+  },
+  {
+    "song": "Super Bass",
+    "artist": "Nicki Minaj",
+    "year": 2011,
+    "trigger": "Boom badoom boom bass",
+    "clue": "Rap-pop crossover",
+    "decade": "2010s"
+  },
+  {
+    "song": "Royals",
+    "artist": "Lorde",
+    "year": 2013,
+    "trigger": "And we’ll never be royals",
+    "clue": "Minimalist pop",
+    "decade": "2010s"
+  },
+  {
+    "song": "Team",
+    "artist": "Lorde",
+    "year": 2013,
+    "trigger": "We live in cities you’ll never see on screen",
+    "clue": "Alt-pop",
+    "decade": "2010s"
+  },
+  {
+    "song": "Happy",
+    "artist": "Pharrell Williams",
+    "year": 2013,
+    "trigger": "Clap along if you feel like happiness is the truth",
+    "clue": "Feel-good anthem",
+    "decade": "2010s"
+  },
+  {
+    "song": "Blurred Lines",
+    "artist": "Robin Thicke ft. Pharrell, T.I.",
+    "year": 2013,
+    "trigger": "I know you want it",
+    "clue": "Controversial hit",
+    "decade": "2010s"
+  },
+  {
+    "song": "Get Lucky",
+    "artist": "Daft Punk ft. Pharrell",
+    "year": 2013,
+    "trigger": "We’re up all night to get lucky",
+    "clue": "Disco revival",
+    "decade": "2010s"
+  },
+  {
+    "song": "Shake It Off",
+    "artist": "Taylor Swift",
+    "year": 2014,
+    "trigger": "Cause the players gonna play",
+    "clue": "Pop anthem",
+    "decade": "2010s"
+  },
+  {
+    "song": "Blank Space",
+    "artist": "Taylor Swift",
+    "year": 2014,
+    "trigger": "Got a long list of ex-lovers",
+    "clue": "Self-aware pop",
+    "decade": "2010s"
+  },
+  {
+    "song": "Style",
+    "artist": "Taylor Swift",
+    "year": 2014,
+    "trigger": "You got that James Dean daydream look",
+    "clue": "80s-inspired pop",
+    "decade": "2010s"
+  },
+  {
+    "song": "Uptown Funk",
+    "artist": "Mark Ronson ft. Bruno Mars",
+    "year": 2014,
+    "trigger": "Don’t believe me just watch",
+    "clue": "Retro funk revival",
+    "decade": "2010s"
+  },
+  {
+    "song": "Locked Out of Heaven",
+    "artist": "Bruno Mars",
+    "year": 2012,
+    "trigger": "Cause you make me feel like I’ve been locked out of heaven",
+    "clue": "Funky pop hit",
+    "decade": "2010s"
+  },
+  {
+    "song": "Hello",
+    "artist": "Adele",
+    "year": 2015,
+    "trigger": "Hello from the other side",
+    "clue": "Comeback ballad",
+    "decade": "2010s"
+  },
+  {
+    "song": "Hotline Bling",
+    "artist": "Drake",
+    "year": 2015,
+    "trigger": "You used to call me on my cell phone",
+    "clue": "Meme hit",
+    "decade": "2010s"
+  },
+  {
+    "song": "One Dance",
+    "artist": "Drake",
+    "year": 2016,
+    "trigger": "That’s why I need a one dance",
+    "clue": "Dancehall-inspired",
+    "decade": "2010s"
+  },
+  {
+    "song": "God’s Plan",
+    "artist": "Drake",
+    "year": 2016,
+    "trigger": "I only love my bed and my mama",
+    "clue": "Viral lyric",
+    "decade": "2010s"
+  },
+  {
+    "song": "Closer",
+    "artist": "The Chainsmokers ft. Halsey",
+    "year": 2016,
+    "trigger": "So baby pull me closer",
+    "clue": "EDM-pop hit",
+    "decade": "2010s"
+  },
+  {
+    "song": "Don’t Let Me Down",
+    "artist": "The Chainsmokers ft. Daya",
+    "year": 2016,
+    "trigger": "Don’t let me down",
+    "clue": "EDM festival hit",
+    "decade": "2010s"
+  },
+  {
+    "song": "Cheap Thrills",
+    "artist": "Sia ft. Sean Paul",
+    "year": 2016,
+    "trigger": "Baby I don’t need dollar bills",
+    "clue": "Dancehall-pop",
+    "decade": "2010s"
+  },
+  {
+    "song": "Chandelier",
+    "artist": "Sia",
+    "year": 2014,
+    "trigger": "I’m gonna swing from the chandelier",
+    "clue": "Vocal powerhouse",
+    "decade": "2010s"
+  },
+  {
+    "song": "Work",
+    "artist": "Rihanna ft. Drake",
+    "year": 2016,
+    "trigger": "Work, work, work, work, work",
+    "clue": "Dancehall-pop",
+    "decade": "2010s"
+  },
+  {
+    "song": "Love on the Brain",
+    "artist": "Rihanna",
+    "year": 2016,
+    "trigger": "Must be love on the brain",
+    "clue": "Soulful ballad",
+    "decade": "2010s"
+  },
+  {
+    "song": "Shape of You",
+    "artist": "Ed Sheeran",
+    "year": 2017,
+    "trigger": "I’m in love with the shape of you",
+    "clue": "Pop smash",
+    "decade": "2010s"
+  },
+  {
+    "song": "Perfect",
+    "artist": "Ed Sheeran",
+    "year": 2017,
+    "trigger": "Darling you look perfect tonight",
+    "clue": "Wedding ballad",
+    "decade": "2010s"
+  },
+  {
+    "song": "Castle on the Hill",
+    "artist": "Ed Sheeran",
+    "year": 2017,
+    "trigger": "I’m on my way",
+    "clue": "Nostalgic anthem",
+    "decade": "2010s"
+  },
+  {
+    "song": "Humble.",
+    "artist": "Kendrick Lamar",
+    "year": 2017,
+    "trigger": "Sit down, be humble",
+    "clue": "Rap anthem",
+    "decade": "2010s"
+  },
+  {
+    "song": "Alright",
+    "artist": "Kendrick Lamar",
+    "year": 2015,
+    "trigger": "We gon’ be alright",
+    "clue": "Protest anthem",
+    "decade": "2010s"
+  },
+  {
+    "song": "Rockstar",
+    "artist": "Post Malone ft. 21 Savage",
+    "year": 2017,
+    "trigger": "I’ve been poppin’ pillies",
+    "clue": "Rap hit",
+    "decade": "2010s"
+  },
+  {
+    "song": "Congratulations",
+    "artist": "Post Malone",
+    "year": 2017,
+    "trigger": "Worked so hard forgot how to vacation",
+    "clue": "Celebration anthem",
+    "decade": "2010s"
+  },
+  {
+    "song": "Bad and Boujee",
+    "artist": "Migos ft. Lil Uzi Vert",
+    "year": 2017,
+    "trigger": "Raindrop, drop top",
+    "clue": "Viral rap hit",
+    "decade": "2010s"
+  },
+  {
+    "song": "Old Town Road",
+    "artist": "Lil Nas X ft. Billy Ray Cyrus",
+    "year": 2019,
+    "trigger": "I’m gonna take my horse",
+    "clue": "Country-rap viral hit",
+    "decade": "2010s"
+  },
+  {
+    "song": "Sunflower",
+    "artist": "Post Malone & Swae Lee",
+    "year": 2018,
+    "trigger": "Then you’re left in the dust",
+    "clue": "Spider-Verse soundtrack",
+    "decade": "2010s"
+  },
+  {
+    "song": "Truth Hurts",
+    "artist": "Lizzo",
+    "year": 2019,
+    "trigger": "Why men great ‘til they gotta be great?",
+    "clue": "Empowerment hit",
+    "decade": "2010s"
+  },
+  {
+    "song": "Good as Hell",
+    "artist": "Lizzo",
+    "year": 2019,
+    "trigger": "I do my hair toss",
+    "clue": "Self-love anthem",
+    "decade": "2010s"
+  },
+  {
+    "song": "Juice",
+    "artist": "Lizzo",
+    "year": 2019,
+    "trigger": "Mirror mirror on the wall",
+    "clue": "Funky pop",
+    "decade": "2010s"
+  },
+  {
+    "song": "Señorita",
+    "artist": "Shawn Mendes & Camila Cabello",
+    "year": 2019,
+    "trigger": "I love it when you call me señorita",
+    "clue": "Latin-pop hit",
+    "decade": "2010s"
+  },
+  {
+    "song": "Havana",
+    "artist": "Camila Cabello ft. Young Thug",
+    "year": 2017,
+    "trigger": "Havana ooh na-na",
+    "clue": "Latin crossover",
+    "decade": "2010s"
+  },
+  {
+    "song": "Bad Guy",
+    "artist": "Billie Eilish",
+    "year": 2019,
+    "trigger": "So you’re a tough guy",
+    "clue": "Alt-pop viral hit",
+    "decade": "2010s"
+  },
+  {
+    "song": "When the Party’s Over",
+    "artist": "Billie Eilish",
+    "year": 2018,
+    "trigger": "Quiet when I’m coming home",
+    "clue": "Haunting ballad",
+    "decade": "2010s"
+  },
+  {
+    "song": "Lovely",
+    "artist": "Billie Eilish & Khalid",
+    "year": 2018,
+    "trigger": "Isn’t it lovely all alone",
+    "clue": "Atmospheric ballad",
+    "decade": "2010s"
+  },
+  {
+    "song": "Thank U, Next",
+    "artist": "Ariana Grande",
+    "year": 2018,
+    "trigger": "Thank u, next",
+    "clue": "Self-growth anthem",
+    "decade": "2010s"
+  },
+  {
+    "song": "No Tears Left to Cry",
+    "artist": "Ariana Grande",
+    "year": 2018,
+    "trigger": "So baby let’s keep dancing",
+    "clue": "Comeback single",
+    "decade": "2010s"
+  },
+  {
+    "song": "Drivers License",
+    "artist": "Olivia Rodrigo",
+    "year": 2021,
+    "trigger": "I got my driver’s license last week",
+    "clue": "Breakout Gen Z ballad",
+    "decade": "2020s"
+  },
+  {
+    "song": "Good 4 U",
+    "artist": "Olivia Rodrigo",
+    "year": 2021,
+    "trigger": "Like a damn sociopath",
+    "clue": "Pop-punk revival",
+    "decade": "2020s"
+  },
+  {
+    "song": "Vampire",
+    "artist": "Olivia Rodrigo",
+    "year": 2023,
+    "trigger": "Bloodsucker, fame fucker",
+    "clue": "Dramatic ballad",
+    "decade": "2020s"
+  },
+  {
+    "song": "Flowers",
+    "artist": "Miley Cyrus",
+    "year": 2023,
+    "trigger": "I can buy myself flowers",
+    "clue": "Empowerment anthem",
+    "decade": "2020s"
+  },
+  {
+    "song": "Midnight Sky",
+    "artist": "Miley Cyrus",
+    "year": 2020,
+    "trigger": "I was born to run, I don’t belong to anyone",
+    "clue": "Pop-rock anthem",
+    "decade": "2020s"
+  },
+  {
+    "song": "As It Was",
+    "artist": "Harry Styles",
+    "year": 2022,
+    "trigger": "In this world, it’s just us",
+    "clue": "Global smash hit",
+    "decade": "2020s"
+  },
+  {
+    "song": "Watermelon Sugar",
+    "artist": "Harry Styles",
+    "year": 2020,
+    "trigger": "Tastes like strawberries",
+    "clue": "Summer anthem",
+    "decade": "2020s"
+  },
+  {
+    "song": "Anti-Hero",
+    "artist": "Taylor Swift",
+    "year": 2022,
+    "trigger": "It’s me, hi, I’m the problem, it’s me",
+    "clue": "Self-aware pop hit",
+    "decade": "2020s"
+  },
+  {
+    "song": "Cruel Summer",
+    "artist": "Taylor Swift",
+    "year": 2020,
+    "trigger": "He looks up grinning like a devil",
+    "clue": "Fan favorite turned #1",
+    "decade": "2020s"
+  },
+  {
+    "song": "Cardigan",
+    "artist": "Taylor Swift",
+    "year": 2020,
+    "trigger": "When I felt like I was an old cardigan",
+    "clue": "Folklore era ballad",
+    "decade": "2020s"
+  },
+  {
+    "song": "Save Your Tears",
+    "artist": "The Weeknd",
+    "year": 2020,
+    "trigger": "Save your tears for another day",
+    "clue": "Synthpop hit",
+    "decade": "2020s"
+  },
+  {
+    "song": "Blinding Lights",
+    "artist": "The Weeknd",
+    "year": 2020,
+    "trigger": "I’m blinded by the lights",
+    "clue": "Biggest hit of the decade so far",
+    "decade": "2020s"
+  },
+  {
+    "song": "Take My Breath",
+    "artist": "The Weeknd",
+    "year": 2021,
+    "trigger": "Take my breath away",
+    "clue": "80s-inspired hit",
+    "decade": "2020s"
+  },
+  {
+    "song": "Peaches",
+    "artist": "Justin Bieber ft. Daniel Caesar, Giveon",
+    "year": 2021,
+    "trigger": "I got my peaches out in Georgia",
+    "clue": "Laid-back R&B-pop",
+    "decade": "2020s"
+  },
+  {
+    "song": "Stay",
+    "artist": "The Kid LAROI & Justin Bieber",
+    "year": 2021,
+    "trigger": "I do the same thing I told you",
+    "clue": "Huge TikTok hit",
+    "decade": "2020s"
+  },
+  {
+    "song": "Industry Baby",
+    "artist": "Lil Nas X & Jack Harlow",
+    "year": 2021,
+    "trigger": "I told you long ago",
+    "clue": "Horn-driven anthem",
+    "decade": "2020s"
+  },
+  {
+    "song": "Montero (Call Me By Your Name)",
+    "artist": "Lil Nas X",
+    "year": 2021,
+    "trigger": "Call me by your name",
+    "clue": "Viral pop-rap hit",
+    "decade": "2020s"
+  },
+  {
+    "song": "About Damn Time",
+    "artist": "Lizzo",
+    "year": 2022,
+    "trigger": "It’s about damn time",
+    "clue": "Feel-good disco vibe",
+    "decade": "2020s"
+  },
+  {
+    "song": "Rumors",
+    "artist": "Lizzo ft. Cardi B",
+    "year": 2021,
+    "trigger": "All the rumors are true",
+    "clue": "Empowerment collab",
+    "decade": "2020s"
+  },
+  {
+    "song": "Break My Soul",
+    "artist": "Beyoncé",
+    "year": 2022,
+    "trigger": "You won’t break my soul",
+    "clue": "House revival anthem",
+    "decade": "2020s"
+  },
+  {
+    "song": "Cuff It",
+    "artist": "Beyoncé",
+    "year": 2022,
+    "trigger": "We gon’ fuck up the night",
+    "clue": "Funky disco-inspired",
+    "decade": "2020s"
+  },
+  {
+    "song": "Therefore I Am",
+    "artist": "Billie Eilish",
+    "year": 2020,
+    "trigger": "Stop, what the hell are you talking about?",
+    "clue": "Minimalist pop",
+    "decade": "2020s"
+  },
+  {
+    "song": "Happier Than Ever",
+    "artist": "Billie Eilish",
+    "year": 2021,
+    "trigger": "When I’m away from you",
+    "clue": "Dynamic ballad-turned-rocker",
+    "decade": "2020s"
+  },
+  {
+    "song": "What Was I Made For?",
+    "artist": "Billie Eilish",
+    "year": 2023,
+    "trigger": "Think I forgot how to be happy",
+    "clue": "Barbie soundtrack ballad",
+    "decade": "2020s"
+  },
+  {
+    "song": "Say So",
+    "artist": "Doja Cat",
+    "year": 2020,
+    "trigger": "Why don’t you say so?",
+    "clue": "TikTok viral hit",
+    "decade": "2020s"
+  },
+  {
+    "song": "Paint the Town Red",
+    "artist": "Doja Cat",
+    "year": 2023,
+    "trigger": "Bitch, I said what I said",
+    "clue": "Hip-hop/pop hit",
+    "decade": "2020s"
+  },
+  {
+    "song": "Levitating",
+    "artist": "Dua Lipa",
+    "year": 2020,
+    "trigger": "You want me, I want you, baby",
+    "clue": "Disco-inspired hit",
+    "decade": "2020s"
+  },
+  {
+    "song": "Don’t Start Now",
+    "artist": "Dua Lipa",
+    "year": 2020,
+    "trigger": "Don’t show up, don’t come out",
+    "clue": "Funky pop",
+    "decade": "2020s"
+  },
+  {
+    "song": "Unholy",
+    "artist": "Sam Smith & Kim Petras",
+    "year": 2022,
+    "trigger": "Mummy don’t know daddy’s getting hot",
+    "clue": "Grammy-winning collab",
+    "decade": "2020s"
+  },
+  {
+    "song": "Last Night",
+    "artist": "Morgan Wallen",
+    "year": 2023,
+    "trigger": "Last night we let the liquor talk",
+    "clue": "Country smash",
+    "decade": "2020s"
+  }
+]
